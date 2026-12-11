@@ -1,3 +1,6 @@
+# This repository is moved here: https://github.com/j-a-dietrich/SpectralAlertViewer
+# This repository will be removed in 2027
+
 # ⚡ Spectral Alerts
 
 Spectral Alerts describe MS² fragmentation patterns that can be linked to toxicologically relevant substructures. Think of them as the MS² counterpart of structural alerts 🧩 — but for spectra!
